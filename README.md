@@ -56,8 +56,8 @@ dotnet run
 ## Built with
 
 - C# and [Raylib-cs](https://github.com/raylib-cs/raylib-cs)
-- JetBrains Rider: _[describe what you used it for, such as running, debugging or refactoring]_
-- AI assistance: Claude helped write and revise gameplay code. _[add any other tools]_
+- JetBrains Rider: build and run the game
+- AI assistance: Claude helped write and revise gameplay code.
 
 All visuals are drawn in code with original names and designs.
 
